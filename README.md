@@ -1,70 +1,192 @@
-# Getting Started with Create React App
+# 🌸 Chácara Sereníssima - Site de Eventos & Lazer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📁 Backup do Projeto - 18/09/2025
 
-## Available Scripts
+Este é o backup completo do site da Chácara Sereníssima criado para apresentar a chácara, calcular preços e permitir reservas.
 
-In the project directory, you can run:
+### 🎯 **O que já está implementado:**
 
-### `npm start`
+#### ✅ **Frontend Completo (React + Tailwind + Shadcn/UI)**
+- **Hero Section** - Logo, nome e call-to-actions
+- **Galeria** - 5 fotos reais da chácara com lightbox
+- **Sobre** - Informações sobre a chácara e tipos de eventos
+- **Preços** - Sistema completo de preços:
+  - Dias úteis: R$ 250/dia + R$ 150 limpeza
+  - Fins de semana: R$ 500/dia + R$ 150 limpeza
+  - Desconto automático de R$ 50 por dia adicional
+- **Calendário** - Seleção de datas e cálculo automático de preços
+- **Contato** - Links para Instagram e informações
+- **Footer** - Navegação e informações adicionais
+- **Design responsivo** com animações e efeitos
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+#### ✅ **Informações Atualizadas:**
+- Instagram da Daniela: @dani.fcslove
+- Instagram da chácara: @serenissimaeventoselazer
+- Localização: R. Eugenia Rosa de Lima 87, São João da Boa Vista - SP
+- Capacidade: 40 pessoas
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+#### 🔄 **Próximos Passos (Para amanhã):**
+1. **Backend** - Implementar sistema de reservas real
+2. **Banco de dados** - Salvar reservas e disponibilidade
+3. **Calendário** - Integrar com dados reais de disponibilidade
+4. **Melhorias** - Ajustes finais e testes
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 **Como Inicializar o Projeto:**
 
-### `npm run build`
+### **Pré-requisitos:**
+- Node.js (versão 18+)
+- Yarn
+- Python 3.8+
+- MongoDB (local ou remoto)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### **Passo 1: Extrair o arquivo**
+```bash
+unzip serenissima-chacara-backup.zip
+cd serenissima-chacara-backup
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### **Passo 2: Configurar Frontend**
+```bash
+cd frontend
+yarn install
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### **Passo 3: Configurar Backend**
+```bash
+cd ../backend
+pip install -r requirements.txt
+```
 
-### `npm run eject`
+### **Passo 4: Inicializar (2 terminais)**
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**Terminal 1 - Frontend:**
+```bash
+cd frontend
+yarn start
+# Acesse: http://localhost:3000
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+**Terminal 2 - Backend:**
+```bash
+cd backend
+python server.py
+# Roda em: http://localhost:8001
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📂 **Estrutura do Projeto:**
 
-## Learn More
+```
+📁 frontend/
+├── 📁 src/
+│   ├── 📁 components/
+│   │   ├── Header.js          # Navegação
+│   │   ├── Hero.js           # Seção principal
+│   │   ├── Gallery.js        # Galeria de fotos
+│   │   ├── About.js          # Sobre a chácara
+│   │   ├── Pricing.js        # Preços
+│   │   ├── Calendar.js       # Calendário e reservas
+│   │   ├── Contact.js        # Contato
+│   │   ├── Footer.js         # Rodapé
+│   │   └── 📁 ui/            # Componentes Shadcn
+│   ├── 📁 pages/
+│   │   └── Home.js           # Página principal
+│   ├── mock.js               # Dados temporários
+│   └── App.js                # App principal
+├── package.json              # Dependências
+└── tailwind.config.js        # Configuração CSS
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+📁 backend/
+├── server.py                 # Servidor FastAPI
+├── requirements.txt          # Dependências Python
+└── .env                      # Variáveis de ambiente
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🎨 **Paleta de Cores Utilizada:**
+- **Principal:** Rosa (#e11d48) e Pink (#db2777)
+- **Neutros:** Branco, cinzas suaves
+- **Acentos:** Verde para descontos, azul para informações
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## 📝 **Funcionalidades Principais:**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 💰 **Sistema de Preços**
+- Cálculo automático baseado em:
+  - Tipo de dia (útil/fim de semana)
+  - Quantidade de dias
+  - Descontos progressivos
+  - Taxa de limpeza única
 
-### Making a Progressive Web App
+### 📅 **Calendário**
+- Seleção de período
+- Visualização de datas ocupadas
+- Cálculo de preço em tempo real
+- Interface intuitiva
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 🖼️ **Galeria**
+- 5 fotos reais da chácara
+- Lightbox com navegação
+- Descrições para cada ambiente
+- Design responsivo
 
-### Advanced Configuration
+### 📱 **Contato**
+- Links diretos para Instagram
+- Informações de localização
+- Capacidade e horários
+- Design atrativo
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 🔧 **Modificações Fáceis:**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### **Alterar Preços:**
+Edite o arquivo `frontend/src/mock.js`:
+```javascript
+export const pricingData = {
+  weekdays: {
+    dailyRate: 250,      // Preço dias úteis
+    cleaningFee: 150,    // Taxa limpeza
+    discount: 50         // Desconto dia adicional
+  },
+  weekends: {
+    dailyRate: 500,      // Preço fins de semana
+    cleaningFee: 150,
+    discount: 50
+  }
+};
+```
 
-### `npm run build` fails to minify
+### **Alterar Informações:**
+Edite `chacaraInfo` no mesmo arquivo para:
+- Capacidade
+- Endereço
+- Contatos
+- Tipos de eventos
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### **Alterar Fotos:**
+Substitua as URLs no array `chacaraImages` em `mock.js`
+
+---
+
+## 🌟 **Status do Projeto:**
+- **Design:** ✅ 100% Completo
+- **Frontend:** ✅ 95% Funcional (pequeno ajuste no calendário)
+- **Backend:** ⏳ Próxima etapa
+- **Responsivo:** ✅ Totalmente responsivo
+- **SEO Ready:** ✅ Estrutura preparada
+
+---
+
+## 📞 **Contatos do Projeto:**
+- **Chácara:** @serenissimaeventoselazer
+- **Daniela:** @dani.fcslove
+- **Localização:** São João da Boa Vista - SP
+
+**Projeto desenvolvido em 18/09/2025**
+**Pronto para continuar amanhã! 🚀**

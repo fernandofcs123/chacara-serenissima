@@ -1,0 +1,93 @@
+/* Container geral do daypicker */
+.card-calendar {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* Ajustes visuais do DayPicker (baseado nas classes do v8) */
+.rdp {
+  --rdp-accent: #e11d48; /* cor principal (vermelho) */
+  --rdp-background: white;
+  border-radius: 10px;
+  box-shadow: none;
+  padding: 14px;
+}
+
+/* Caixa do calendário */
+.rdp-table {
+  border-radius: 8px;
+  border: 1px solid #efefef;
+  overflow: hidden;
+}
+
+/* Cabeçalho (mês) */
+.rdp-caption {
+  text-align: center;
+  font-weight: 600;
+  padding: 12px 0;
+}
+
+/* dias */
+.rdp-day {
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  margin: 4px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+}
+
+/* hover */
+.rdp-day:hover {
+  background: #fff0f3;
+  cursor: pointer;
+}
+
+/* selecionado (range) */
+.rdp-selected,
+.rdp-range-start,
+.rdp-range-end {
+  background: #e11d48;
+  color: white;
+  border-radius: 8px !important;
+}
+
+/* meio do range */
+.rdp-range {
+  background: rgba(225,29,72,0.12);
+  color: #111827;
+  border-radius: 0;
+}
+
+/* ocupado (disabled) */
+.rdp-occupied {
+  background: #efefef;
+  color: #8b8b90;
+  cursor: not-allowed;
+  border-radius: 8px;
+}
+
+/* Hoje */
+.rdp-today {
+  border: 2px solid #ffd6de;
+  border-radius: 8px;
+}
+
+/* remover outline feio quando focado pelo teclado */
+.rdp-day:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(225,29,72,0.12);
+}
+
+/* legenda */
+.legend-box {
+  display:inline-block;
+  width:16px; height:16px; border-radius:4px;
+  border:1px solid transparent;
+}
+.selected-box { background:#e11d48; }
+.occupied-box { background:#efefef; border:1px solid #ddd; }
+.today-box { background: #fff; border:2px solid #ffd6de; }
